@@ -14,7 +14,7 @@
     "risk_fallback": "when initial_risk is missing, infer abs(entry - stop_loss); unrecoverable records are excluded from R statistics"
   },
   "data_quality": {
-    "total_rows": 906,
+    "total_rows": 911,
     "closed_rows": 897,
     "strict_24h_rows": 801,
     "strict_boundary_rows": 801,
