@@ -73464,10 +73464,10 @@
         "tp2_hit_at": null,
         "sl_hit_at": null,
         "exit_reason": null,
-        "last_price": 0.00291,
-        "last_checked_at": "2026-12-19T04:15:00+00:00",
+        "last_price": 0.00294,
+        "last_checked_at": "2026-12-19T10:05:00+00:00",
         "max_favorable_pct": 1.7182130584192483,
-        "max_adverse_pct": 1.030927835051534,
+        "max_adverse_pct": 2.0618556701030832,
         "expiry_at": "2026-12-19T22:27:37.639325+00:00",
         "resolution_source": null,
         "runner_enabled": 0,
@@ -73478,7 +73478,7 @@
         "trailing_atr_multiplier": 2.0,
         "initial_risk": 0.0001167857142857138,
         "realized_r": 0.0,
-        "unrealized_r": 3.713475330837217e-15,
+        "unrealized_r": -0.25688073394495214,
         "signal_source": "PRIMARY",
         "confluence_score": 70.0,
         "confluence_tier": "A_SETUP"
@@ -73551,7 +73551,7 @@
         "sl_hit_at": null,
         "exit_reason": null,
         "last_price": 0.9996,
-        "last_checked_at": "2026-12-19T04:15:00+00:00",
+        "last_checked_at": "2026-12-19T10:05:00+00:00",
         "max_favorable_pct": 0.0,
         "max_adverse_pct": 0.010005002501249523,
         "expiry_at": "2026-12-19T22:27:38.567928+00:00",
@@ -73593,9 +73593,9 @@
         "tp2_hit_at": null,
         "sl_hit_at": null,
         "exit_reason": null,
-        "last_price": 0.04261,
-        "last_checked_at": "2026-12-19T04:15:00+00:00",
-        "max_favorable_pct": 2.5017869907076538,
+        "last_price": 0.04404,
+        "last_checked_at": "2026-12-19T10:05:00+00:00",
+        "max_favorable_pct": 5.599237550631398,
         "max_adverse_pct": 1.8108172504169733,
         "expiry_at": "2026-12-19T22:27:38.992705+00:00",
         "resolution_source": null,
@@ -73607,7 +73607,7 @@
         "trailing_atr_multiplier": 2.0,
         "initial_risk": 0.0019371428571428526,
         "realized_r": 0.0,
-        "unrealized_r": 0.33038348082596036,
+        "unrealized_r": 1.068584070796464,
         "signal_source": "PRIMARY",
         "confluence_score": 70.0,
         "confluence_tier": "A_SETUP"
@@ -73636,10 +73636,10 @@
         "tp2_hit_at": null,
         "sl_hit_at": null,
         "exit_reason": null,
-        "last_price": 0.0342,
-        "last_checked_at": "2026-12-19T04:15:00+00:00",
+        "last_price": 0.0345,
+        "last_checked_at": "2026-12-19T10:05:00+00:00",
         "max_favorable_pct": 1.1799410029498454,
-        "max_adverse_pct": 2.06489675516224,
+        "max_adverse_pct": 2.654867256637162,
         "expiry_at": "2026-12-19T22:27:39.468120+00:00",
         "resolution_source": null,
         "runner_enabled": 0,
@@ -73650,7 +73650,7 @@
         "trailing_atr_multiplier": 2.0,
         "initial_risk": 0.0037071428571428533,
         "realized_r": 0.0,
-        "unrealized_r": -0.08092485549133001,
+        "unrealized_r": -0.16184971098266002,
         "signal_source": "PRIMARY",
         "confluence_score": 70.0,
         "confluence_tier": "A_SETUP"
@@ -76486,6 +76486,12 @@
         "generated_at": "2026-12-19T04:25:21.030518+00:00",
         "selection_json": "{\"generated_at\": \"2026-12-19T04:25:21.030518+00:00\", \"reserves\": [{\"avg_engine_score\": 63.7, \"avg_r\": -0.761, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 55107954.63, \"realized_vol_24h_pct\": 0.035, \"score\": 24.2, \"scored\": 2, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.01, \"symbol\": \"RLUSDUSDT\", \"trades\": 3, \"trend_7d_pct\": 0.03, \"win_rate_pct\": 0.0}, {\"avg_engine_score\": 66.8, \"avg_r\": -0.864, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 3397331.61, \"realized_vol_24h_pct\": 5.239, \"score\": 23.35, \"scored\": 3, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.078, \"symbol\": \"PROMUSDT\", \"trades\": 4, \"trend_7d_pct\": -22.27, \"win_rate_pct\": 0.0}, {\"avg_engine_score\": 66.3, \"avg_r\": -0.728, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 3063929.06, \"realized_vol_24h_pct\": 5.279, \"score\": 22.71, \"scored\": 2, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.0485, \"symbol\": \"QNTUSDT\", \"trades\": 3, \"trend_7d_pct\": 10.33, \"win_rate_pct\": 0.0}], \"rotation\": {\"added\": [\"ASTERUSDT\"], \"reason\": \"WEEKLY_RANK_REFRESH\", \"removed\": [\"KAVAUSDT\"]}, \"selected\": [{\"avg_engine_score\": 68.0, \"avg_r\": 0.75, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 8741853.33, \"realized_vol_24h_pct\": 3.651, \"score\": 51.13, \"scored\": 4, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.0207, \"symbol\": \"AAVEUSDT\", \"trades\": 4, \"trend_7d_pct\": 11.99, \"win_rate_pct\": 75.0}, {\"avg_engine_score\": 66.1, \"avg_r\": 0.275, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 13710150.63, \"realized_vol_24h_pct\": 0.023, \"score\": 44.02, \"scored\": 4, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.01, \"symbol\": \"RWUSDUSDT\", \"trades\": 8, \"trend_7d_pct\": 0.0, \"win_rate_pct\": 75.0}, {\"avg_engine_score\": 65.4, \"avg_r\": 0.199, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 41019769.13, \"realized_vol_24h_pct\": 3.335, \"score\": 43.68, \"scored\": 4, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.0071, \"symbol\": \"NVDABUSDT\", \"trades\": 5, \"trend_7d_pct\": 10.5, \"win_rate_pct\": 50.0}, {\"avg_engine_score\": 66.2, \"avg_r\": 0.48, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 34604720.2, \"realized_vol_24h_pct\": 4.653, \"score\": 42.93, \"scored\": 2, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.243, \"symbol\": \"PEPEUSDT\", \"trades\": 4, \"trend_7d_pct\": 13.74, \"win_rate_pct\": 100.0}, {\"avg_engine_score\": 67.7, \"avg_r\": -0.222, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 4378206.91, \"realized_vol_24h_pct\": 4.607, \"score\": 33.38, \"scored\": 3, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.1001, \"symbol\": \"STXUSDT\", \"trades\": 3, \"trend_7d_pct\": 1.73, \"win_rate_pct\": 33.33}, {\"avg_engine_score\": 63.7, \"avg_r\": -0.069, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 2632424.9, \"realized_vol_24h_pct\": 4.282, \"score\": 31.94, \"scored\": 2, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.0369, \"symbol\": \"TQQQBUSDT\", \"trades\": 3, \"trend_7d_pct\": 17.17, \"win_rate_pct\": 50.0}, {\"avg_engine_score\": 63.2, \"avg_r\": -0.258, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 43234939.43, \"realized_vol_24h_pct\": 0.023, \"score\": 31.43, \"scored\": 2, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.001, \"symbol\": \"UUSDT\", \"trades\": 6, \"trend_7d_pct\": 0.02, \"win_rate_pct\": 0.0}, {\"avg_engine_score\": 67.0, \"avg_r\": -0.203, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 3261333.91, \"realized_vol_24h_pct\": 6.237, \"score\": 30.78, \"scored\": 2, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.0559, \"symbol\": \"BEAMXUSDT\", \"trades\": 4, \"trend_7d_pct\": 1.76, \"win_rate_pct\": 0.0}, {\"avg_engine_score\": 63.8, \"avg_r\": -0.369, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 7819394.55, \"realized_vol_24h_pct\": 0.154, \"score\": 28.41, \"scored\": 2, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.01, \"symbol\": \"FDUSDUSDT\", \"trades\": 6, \"trend_7d_pct\": 0.05, \"win_rate_pct\": 0.0}, {\"avg_engine_score\": 66.0, \"avg_r\": -0.614, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 3405895.38, \"realized_vol_24h_pct\": 2.557, \"score\": 26.95, \"scored\": 3, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.0482, \"symbol\": \"ASTERUSDT\", \"trades\": 5, \"trend_7d_pct\": 5.99, \"win_rate_pct\": 0.0}], \"source\": \"PAPER_LEDGER_HISTORY_PLUS_BINANCE_LIQUIDITY\", \"unfilled_active_slots\": 0, \"unfilled_reserve_slots\": 2}",
         "source": "PAPER_LEDGER_HISTORY_PLUS_BINANCE_LIQUIDITY"
+      },
+      {
+        "id": 48,
+        "generated_at": "2026-12-19T10:13:41.078057+00:00",
+        "selection_json": "{\"generated_at\": \"2026-12-19T10:13:41.078057+00:00\", \"reserves\": [{\"avg_engine_score\": 66.0, \"avg_r\": -0.614, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 3785931.4, \"realized_vol_24h_pct\": 2.554, \"score\": 27.04, \"scored\": 3, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.0245, \"symbol\": \"ASTERUSDT\", \"trades\": 5, \"trend_7d_pct\": 6.17, \"win_rate_pct\": 0.0}, {\"avg_engine_score\": 63.7, \"avg_r\": -0.761, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 51613328.02, \"realized_vol_24h_pct\": 0.035, \"score\": 24.14, \"scored\": 2, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.01, \"symbol\": \"RLUSDUSDT\", \"trades\": 3, \"trend_7d_pct\": 0.02, \"win_rate_pct\": 0.0}, {\"avg_engine_score\": 66.8, \"avg_r\": -0.864, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 2299185.6, \"realized_vol_24h_pct\": 5.246, \"score\": 23.01, \"scored\": 3, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.1042, \"symbol\": \"PROMUSDT\", \"trades\": 4, \"trend_7d_pct\": -21.38, \"win_rate_pct\": 0.0}, {\"avg_engine_score\": 68.0, \"avg_r\": -0.72, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 2048777.19, \"realized_vol_24h_pct\": 4.073, \"score\": 22.83, \"scored\": 2, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.026, \"symbol\": \"APTUSDT\", \"trades\": 4, \"trend_7d_pct\": 13.24, \"win_rate_pct\": 0.0}, {\"avg_engine_score\": 66.3, \"avg_r\": -0.728, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 3033081.34, \"realized_vol_24h_pct\": 5.276, \"score\": 22.7, \"scored\": 2, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.0243, \"symbol\": \"QNTUSDT\", \"trades\": 3, \"trend_7d_pct\": 8.86, \"win_rate_pct\": 0.0}], \"rotation\": {\"added\": [\"GENIUSUSDT\"], \"reason\": \"WEEKLY_RANK_REFRESH\", \"removed\": [\"ASTERUSDT\"]}, \"selected\": [{\"avg_engine_score\": 68.0, \"avg_r\": 0.75, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 8827270.46, \"realized_vol_24h_pct\": 3.645, \"score\": 51.14, \"scored\": 4, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.0104, \"symbol\": \"AAVEUSDT\", \"trades\": 4, \"trend_7d_pct\": 9.25, \"win_rate_pct\": 75.0}, {\"avg_engine_score\": 66.1, \"avg_r\": 0.275, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 14890853.5, \"realized_vol_24h_pct\": 0.023, \"score\": 44.09, \"scored\": 4, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.01, \"symbol\": \"RWUSDUSDT\", \"trades\": 8, \"trend_7d_pct\": 0.01, \"win_rate_pct\": 75.0}, {\"avg_engine_score\": 65.4, \"avg_r\": 0.199, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 38385146.79, \"realized_vol_24h_pct\": 3.337, \"score\": 43.63, \"scored\": 4, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.0071, \"symbol\": \"NVDABUSDT\", \"trades\": 5, \"trend_7d_pct\": 10.84, \"win_rate_pct\": 50.0}, {\"avg_engine_score\": 66.2, \"avg_r\": 0.48, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 40249359.27, \"realized_vol_24h_pct\": 4.743, \"score\": 43.06, \"scored\": 2, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.2372, \"symbol\": \"PEPEUSDT\", \"trades\": 4, \"trend_7d_pct\": 16.8, \"win_rate_pct\": 100.0}, {\"avg_engine_score\": 68.3, \"avg_r\": 0.019, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 2022321.62, \"realized_vol_24h_pct\": 5.674, \"score\": 33.96, \"scored\": 2, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.1187, \"symbol\": \"GENIUSUSDT\", \"trades\": 6, \"trend_7d_pct\": -3.9, \"win_rate_pct\": 50.0}, {\"avg_engine_score\": 67.7, \"avg_r\": -0.222, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 3655113.64, \"realized_vol_24h_pct\": 4.645, \"score\": 33.22, \"scored\": 3, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.1008, \"symbol\": \"STXUSDT\", \"trades\": 3, \"trend_7d_pct\": 0.41, \"win_rate_pct\": 33.33}, {\"avg_engine_score\": 63.7, \"avg_r\": -0.069, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 2569486.06, \"realized_vol_24h_pct\": 4.283, \"score\": 31.92, \"scored\": 2, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.0184, \"symbol\": \"TQQQBUSDT\", \"trades\": 3, \"trend_7d_pct\": 17.45, \"win_rate_pct\": 50.0}, {\"avg_engine_score\": 63.2, \"avg_r\": -0.258, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 46634320.52, \"realized_vol_24h_pct\": 0.024, \"score\": 31.5, \"scored\": 2, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.001, \"symbol\": \"UUSDT\", \"trades\": 6, \"trend_7d_pct\": 0.0, \"win_rate_pct\": 0.0}, {\"avg_engine_score\": 67.0, \"avg_r\": -0.203, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 2004634.95, \"realized_vol_24h_pct\": 6.247, \"score\": 30.36, \"scored\": 2, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.0565, \"symbol\": \"BEAMXUSDT\", \"trades\": 4, \"trend_7d_pct\": 1.0, \"win_rate_pct\": 0.0}, {\"avg_engine_score\": 63.8, \"avg_r\": -0.369, \"eligible\": true, \"market_data_source\": \"BINANCE_SPOT_24H_BOOK_TICKER_CLOSED_4H_CANDLES\", \"quote_volume_24h_usd\": 7928728.05, \"realized_vol_24h_pct\": 0.153, \"score\": 28.43, \"scored\": 2, \"source\": \"PAPER_LEDGER_HISTORY\", \"spread_pct\": 0.01, \"symbol\": \"FDUSDUSDT\", \"trades\": 6, \"trend_7d_pct\": -0.02, \"win_rate_pct\": 0.0}], \"source\": \"PAPER_LEDGER_HISTORY_PLUS_BINANCE_LIQUIDITY\", \"unfilled_active_slots\": 0, \"unfilled_reserve_slots\": 0}",
+        "source": "PAPER_LEDGER_HISTORY_PLUS_BINANCE_LIQUIDITY"
       }
     ]
   },
@@ -77140,6 +77146,19 @@
         "daily_return_pct": 0.10113511283662557,
         "weekly_return_pct": 1.8952106436181504,
         "max_drawdown_pct": 2.442805333510297
+      },
+      {
+        "id": 50,
+        "captured_at": "2026-12-19T10:13:10.156944+00:00",
+        "equity_index": 98.52259212951678,
+        "open_positions": 4,
+        "aggregate_open_risk_pct": 1.0,
+        "realized_r": -6.292818441135081,
+        "unrealized_r": 0.3831869592022247,
+        "total_r": -5.909631481932856,
+        "daily_return_pct": 0.20294109404785932,
+        "weekly_return_pct": 1.9988412556847024,
+        "max_drawdown_pct": 2.3435866191966066
       }
     ]
   },
@@ -77789,6 +77808,16 @@
         "id": 64,
         "event_key": "OPEN_POSITION_LIMIT:2026-12-19T04:24:57.528997+00:00",
         "occurred_at": "2026-12-19T04:24:57.528997+00:00",
+        "event_type": "OPEN_POSITION_LIMIT",
+        "severity": "CRITICAL",
+        "observed_value": 4.0,
+        "limit_value": 3.0,
+        "details": "Open FV1 positions exceed limit"
+      },
+      {
+        "id": 65,
+        "event_key": "OPEN_POSITION_LIMIT:2026-12-19T10:13:10.156944+00:00",
+        "occurred_at": "2026-12-19T10:13:10.156944+00:00",
         "event_type": "OPEN_POSITION_LIMIT",
         "severity": "CRITICAL",
         "observed_value": 4.0,
