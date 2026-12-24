@@ -428,10 +428,10 @@
       "win_pct": 25.0
     },
     "BARUSDT": {
-      "avg_net_pct": 0.644,
-      "closed": 3,
-      "scored": 0,
-      "win_pct": null
+      "avg_net_pct": -0.272,
+      "closed": 4,
+      "scored": 1,
+      "win_pct": 0.0
     },
     "BBUSDT": {
       "avg_net_pct": -0.04,
@@ -572,10 +572,10 @@
       "win_pct": 0.0
     },
     "CELRUSDT": {
-      "avg_net_pct": -0.456,
-      "closed": 1,
-      "scored": 0,
-      "win_pct": null
+      "avg_net_pct": -2.533,
+      "closed": 2,
+      "scored": 1,
+      "win_pct": 0.0
     },
     "CETUSUSDT": {
       "avg_net_pct": 3.104,
@@ -1166,14 +1166,20 @@
       "win_pct": 50.0
     },
     "HOODBUSDT": {
-      "avg_net_pct": 5.515,
-      "closed": 2,
-      "scored": 2,
+      "avg_net_pct": 4.764,
+      "closed": 3,
+      "scored": 3,
       "win_pct": 100.0
     },
     "HOTUSDT": {
       "avg_net_pct": 0.696,
       "closed": 4,
+      "scored": 1,
+      "win_pct": 100.0
+    },
+    "HPEBUSDT": {
+      "avg_net_pct": 2.367,
+      "closed": 1,
       "scored": 1,
       "win_pct": 100.0
     },
@@ -1484,10 +1490,10 @@
       "win_pct": 100.0
     },
     "METISUSDT": {
-      "avg_net_pct": 6.465,
-      "closed": 2,
-      "scored": 2,
-      "win_pct": 100.0
+      "avg_net_pct": 2.915,
+      "closed": 3,
+      "scored": 3,
+      "win_pct": 66.7
     },
     "METUSDT": {
       "avg_net_pct": 2.698,
@@ -1544,8 +1550,8 @@
       "win_pct": null
     },
     "MRNABUSDT": {
-      "avg_net_pct": 2.319,
-      "closed": 2,
+      "avg_net_pct": 1.98,
+      "closed": 3,
       "scored": 1,
       "win_pct": 100.0
     },
@@ -1694,9 +1700,9 @@
       "win_pct": null
     },
     "OPGUSDT": {
-      "avg_net_pct": 2.213,
-      "closed": 3,
-      "scored": 2,
+      "avg_net_pct": 3.006,
+      "closed": 4,
+      "scored": 3,
       "win_pct": 100.0
     },
     "OPNUSDT": {
@@ -1778,8 +1784,8 @@
       "win_pct": 100.0
     },
     "PLTRBUSDT": {
-      "avg_net_pct": -1.81,
-      "closed": 1,
+      "avg_net_pct": -0.271,
+      "closed": 2,
       "scored": 1,
       "win_pct": 0.0
     },
@@ -1826,8 +1832,8 @@
       "win_pct": null
     },
     "PROMUSDT": {
-      "avg_net_pct": -10.695,
-      "closed": 4,
+      "avg_net_pct": -9.037,
+      "closed": 5,
       "scored": 3,
       "win_pct": 0.0
     },
@@ -2478,6 +2484,12 @@
       "closed": 1,
       "scored": 1,
       "win_pct": 100.0
+    },
+    "XIAOMIBUSDT": {
+      "avg_net_pct": 0.431,
+      "closed": 1,
+      "scored": 0,
+      "win_pct": null
     },
     "XNOUSDT": {
       "avg_net_pct": -5.928,
