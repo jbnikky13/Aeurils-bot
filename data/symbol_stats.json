@@ -433,6 +433,12 @@
       "scored": 1,
       "win_pct": 0.0
     },
+    "BBBUSDT": {
+      "avg_net_pct": 3.814,
+      "closed": 1,
+      "scored": 1,
+      "win_pct": 100.0
+    },
     "BBUSDT": {
       "avg_net_pct": -0.04,
       "closed": 6,
@@ -1208,9 +1214,9 @@
       "win_pct": 100.0
     },
     "ICPUSDT": {
-      "avg_net_pct": -0.606,
-      "closed": 2,
-      "scored": 1,
+      "avg_net_pct": -1.642,
+      "closed": 3,
+      "scored": 2,
       "win_pct": 0.0
     },
     "IDUSDT": {
@@ -1982,10 +1988,10 @@
       "win_pct": 100.0
     },
     "ROSEUSDT": {
-      "avg_net_pct": 5.207,
-      "closed": 1,
-      "scored": 1,
-      "win_pct": 100.0
+      "avg_net_pct": 0.633,
+      "closed": 2,
+      "scored": 2,
+      "win_pct": 50.0
     },
     "RSRUSDT": {
       "avg_net_pct": -5.75,
