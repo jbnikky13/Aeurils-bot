@@ -3,10 +3,10 @@
 Both rules are configurable through environment variables. They only decide
 which generated signals are kept; they never place orders.
 
-- SYMBOL_ALLOWLIST: comma-separated Binance USDT spot symbols. Empty string
-  disables the allowlist (full universe). The default is a fixed list of
-  high-liquidity pairs chosen by liquidity, NOT by past P&L, so it can be
-  judged fairly on new signals. Verify the list against live 24h volume.
+- Token list: data/token_list.json (edit with `python -m trade_bot.token_list`).
+  SYMBOL_ALLOWLIST env overrides it; empty string disables the restriction.
+- Per-token history: a token with a poor track record (see symbol_memory) is
+  skipped once it has enough scored trades.
 - MIN_PUBLISH_SCORE: minimum signal score (default 65). The 60-64 band was
   unprofitable in the accumulated paper ledger.
 - MIN_LONG_SCORE: extra minimum for LONG signals (default 70). Longs were the
@@ -14,17 +14,13 @@ which generated signals are kept; they never place orders.
 """
 import os
 
-DEFAULT_ALLOWLIST = (
-    "BTCUSDT", "ETHUSDT", "BNBUSDT", "SOLUSDT", "XRPUSDT",
-    "DOGEUSDT", "ADAUSDT", "AVAXUSDT", "LINKUSDT", "LTCUSDT",
-)
+from .symbol_memory import history_allows
+from .token_list import load as load_tokens
 
 
 def symbol_allowlist():
-    raw = os.getenv("SYMBOL_ALLOWLIST")
-    if raw is None:
-        return set(DEFAULT_ALLOWLIST)
-    return {s.strip().upper() for s in raw.split(",") if s.strip()}
+    """Active token list (SYMBOL_ALLOWLIST env, else data/token_list.json)."""
+    return set(load_tokens())
 
 
 def filter_symbols(symbols):
@@ -33,6 +29,10 @@ def filter_symbols(symbols):
     if not allowed:
         return list(symbols)
     return [s for s in symbols if str(s).upper() in allowed]
+
+
+def passes_history_rule(symbol):
+    return history_allows(symbol)
 
 
 def passes_score_rule(signal):

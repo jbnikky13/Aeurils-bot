@@ -1,0 +1,16 @@
+{
+  "description": "Tokens the bot may publish signals for. Edit with: python -m trade_bot.token_list. SYMBOL_ALLOWLIST env var overrides this file when set.",
+  "source": "reset to shortlist",
+  "symbols": [
+    "METABUSDT",
+    "STOUSDT",
+    "PEOPLEUSDT",
+    "0GUSDT",
+    "GLMRUSDT",
+    "BNSOLUSDT",
+    "ADXUSDT",
+    "CATIUSDT",
+    "PENDLEUSDT",
+    "WINUSDT"
+  ]
+}

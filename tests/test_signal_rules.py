@@ -3,7 +3,7 @@ import unittest
 from types import SimpleNamespace
 from unittest import mock
 
-from trade_bot.signal_rules import DEFAULT_ALLOWLIST, filter_symbols, passes_score_rule
+from trade_bot.signal_rules import filter_symbols, passes_score_rule
 
 
 def sig(score, direction):
@@ -20,9 +20,9 @@ class SignalRulesTests(unittest.TestCase):
     def tearDown(self):
         self._env.stop()
 
-    def test_default_allowlist_filters_universe(self):
-        universe = ["BTCUSDT", "PEOPLEUSDT", "ETHUSDT", "EPICUSDT"]
-        self.assertEqual(filter_symbols(universe), ["BTCUSDT", "ETHUSDT"])
+    def test_default_token_list_filters_universe(self):
+        universe = ["BTCUSDT", "PEOPLEUSDT", "WINUSDT", "EPICUSDT"]
+        self.assertEqual(filter_symbols(universe), ["PEOPLEUSDT", "WINUSDT"])
 
     def test_empty_allowlist_keeps_full_universe(self):
         os.environ["SYMBOL_ALLOWLIST"] = ""
@@ -32,9 +32,6 @@ class SignalRulesTests(unittest.TestCase):
     def test_custom_allowlist_is_case_insensitive(self):
         os.environ["SYMBOL_ALLOWLIST"] = " solusdt, xrpusdt "
         self.assertEqual(filter_symbols(["BTCUSDT", "SOLUSDT", "XRPUSDT"]), ["SOLUSDT", "XRPUSDT"])
-
-    def test_default_list_has_no_duplicates(self):
-        self.assertEqual(len(DEFAULT_ALLOWLIST), len(set(DEFAULT_ALLOWLIST)))
 
     def test_score_below_65_rejected(self):
         self.assertFalse(passes_score_rule(sig(64, "SHORT")))
