@@ -64,12 +64,14 @@ jobs:
         run: python -m trade_bot.paper_persistence
       - name: Refresh per-token history from the persisted ledger
         run: python -m trade_bot.symbol_memory refresh
+      - name: Discover similar tokens and apply safe list changes
+        run: python -m trade_bot.token_discovery run
       - name: Commit paper-trade results
         run: |
           set -euo pipefail
           git config user.name 'aurelis-bot'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/aurelis_paper_ledger.json data/aurelis_performance_audit_v2.json data/symbol_stats.json
+          git add data/aurelis_paper_ledger.json data/aurelis_performance_audit_v2.json data/symbol_stats.json data/token_list.json data/token_suggestions.json data/token_changes.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'chore: update AURELIS paper-trade results'
           for attempt in 1 2 3 4 5; do

@@ -1,0 +1,51 @@
+{
+  "active": [
+    "METABUSDT",
+    "STOUSDT",
+    "PEOPLEUSDT",
+    "0GUSDT",
+    "GLMRUSDT",
+    "BNSOLUSDT",
+    "ADXUSDT",
+    "CATIUSDT",
+    "PENDLEUSDT",
+    "WINUSDT"
+  ],
+  "suggestions": [
+    {
+      "symbol": "RKLBBUSDT",
+      "scored": 3,
+      "win_pct": 66.7,
+      "avg_net_pct": 3.5,
+      "similarity_distance": 0.006
+    },
+    {
+      "symbol": "MINAUSDT",
+      "scored": 3,
+      "win_pct": 66.7,
+      "avg_net_pct": 1.26,
+      "similarity_distance": 0.05
+    },
+    {
+      "symbol": "METISUSDT",
+      "scored": 3,
+      "win_pct": 66.7,
+      "avg_net_pct": 2.92,
+      "similarity_distance": 0.054
+    },
+    {
+      "symbol": "HOODBUSDT",
+      "scored": 3,
+      "win_pct": 100.0,
+      "avg_net_pct": 4.76,
+      "similarity_distance": 0.08
+    },
+    {
+      "symbol": "KAITOUSDT",
+      "scored": 3,
+      "win_pct": 66.7,
+      "avg_net_pct": 3.74,
+      "similarity_distance": 0.082
+    }
+  ]
+}
