@@ -14,7 +14,6 @@ CLI:
   python -m trade_bot.symbol_memory refresh   # rebuild data/symbol_stats.json
   python -m trade_bot.symbol_memory show      # print stats for active tokens
 """
-import datetime as dt
 import json
 import os
 import statistics as st
@@ -58,11 +57,9 @@ def refresh(ledger_path=LEDGER, out_path=STATS):
     if rows and not isinstance(rows[0], dict):
         rows = [dict(zip(cols, r)) for r in rows]
     stats = build_stats(rows)
-    payload = {
-        "updated_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-        "source": os.path.basename(ledger_path),
-        "symbols": stats,
-    }
+    # No timestamp: the file changes only when the stats change, so scheduled
+    # runs don't create a commit every time.
+    payload = {"source": os.path.basename(ledger_path), "symbols": stats}
     with open(out_path, "w") as f:
         json.dump(payload, f, indent=2, sort_keys=True)
         f.write("\n")
