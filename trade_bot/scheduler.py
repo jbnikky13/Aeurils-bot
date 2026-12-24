@@ -5,6 +5,7 @@ from .formatter import format_signal
 from .signal_lifecycle import record_open
 from .paper_trader import open_paper_trade
 from .confluence_gate import evaluate
+from .signal_rules import filter_symbols, passes_score_rule
 from .confluence_providers import crypto_evidence
 from .binance_universe import all_binance_usdt_spot_symbols
 from .signal_execution import execute_signal_if_enabled
@@ -40,7 +41,7 @@ async def _run_crypto(symbol,sem):
         except Exception:return None
 
 def _fallback_candidates(evaluated,minimum):
-    candidates=[(s,g) for kind,symbol,s,g in evaluated if s is not None and getattr(s,'direction','WAIT')!='WAIT' and _within_horizon(s) and _regime_ok(s) and g.get('passed',0)>=minimum]
+    candidates=[(s,g) for kind,symbol,s,g in evaluated if s is not None and getattr(s,'direction','WAIT')!='WAIT' and _within_horizon(s) and _regime_ok(s) and g.get('passed',0)>=minimum and passes_score_rule(s)]
     candidates.sort(key=lambda x:(int(x[1].get('passed',0)),float(getattr(x[0],'score',0) or 0),float(getattr(x[0],'risk_reward',0) or 0)),reverse=True)
     return candidates
 
@@ -69,6 +70,7 @@ async def daily_scan(context:ContextTypes.DEFAULT_TYPE):
         await context.bot.send_message(chat_id=CHAT_ID,text='🔴 AURELIS SCAN FAILED\n\nStage: Binance market universe\nReason: Could not validate Binance-listed symbols.')
         raise
     if MAX_UNIVERSE_SCAN>0:base_crypto=base_crypto[:MAX_UNIVERSE_SCAN]
+    base_crypto=filter_symbols(base_crypto)
     pairs=[('crypto',s) for s in base_crypto]
     sem=asyncio.Semaphore(max(1,MARKET_DATA_CONCURRENCY))
     raw=await asyncio.gather(*[_run_crypto(s,sem) for _,s in pairs])
@@ -86,7 +88,7 @@ async def daily_scan(context:ContextTypes.DEFAULT_TYPE):
     evaluated=await asyncio.gather(*[gated(kind,symbol,signal) for (kind,symbol),signal in zip(pairs,raw)])
     minimum=int(os.getenv('MIN_CONFLUENCES','6'))
     technical_candidates=[(s,g) for kind,symbol,s,g in evaluated if s is not None and getattr(s,'direction','WAIT')!='WAIT']
-    gated_candidates=[(s,g) for s,g in technical_candidates if g.get('actionable') and g.get('passed',0)>=minimum and _regime_ok(s)]
+    gated_candidates=[(s,g) for s,g in technical_candidates if g.get('actionable') and g.get('passed',0)>=minimum and _regime_ok(s) and passes_score_rule(s)]
     candidates=[x for x in gated_candidates if _within_horizon(x[0])]
     candidates.sort(key=lambda x:(float(getattr(x[0],'score',0) or 0),int(x[1].get('passed',0)),float(getattr(x[0],'risk_reward',0) or 0)),reverse=True)
 
