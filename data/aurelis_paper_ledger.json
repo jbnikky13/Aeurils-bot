@@ -81609,6 +81609,19 @@
         "daily_return_pct": 0.0,
         "weekly_return_pct": 1.06010407583359,
         "max_drawdown_pct": 0.4762019574076527
+      },
+      {
+        "id": 76,
+        "captured_at": "2026-12-25T05:51:46.432731+00:00",
+        "equity_index": 102.81374175545936,
+        "open_positions": 0,
+        "aggregate_open_risk_pct": 0.0,
+        "realized_r": 11.254967021837423,
+        "unrealized_r": 0.0,
+        "total_r": 11.254967021837423,
+        "daily_return_pct": 0.0,
+        "weekly_return_pct": 1.06010407583359,
+        "max_drawdown_pct": 0.4762019574076527
       }
     ]
   },
