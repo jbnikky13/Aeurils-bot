@@ -3,8 +3,9 @@
 Both rules are configurable through environment variables. They only decide
 which generated signals are kept; they never place orders.
 
-- Token list: data/token_list.json (edit with `python -m trade_bot.token_list`).
-  SYMBOL_ALLOWLIST env overrides it; empty string disables the restriction.
+- Priority tokens: data/token_list.json (edit with `python -m trade_bot.token_list`).
+  They receive PRIORITY_SCORE_BONUS when candidates are ranked. They do not
+  restrict the scan, so the full Binance universe is still considered.
 - Per-token history: a token with a poor track record (see symbol_memory) is
   skipped once it has enough scored trades.
 - MIN_PUBLISH_SCORE: minimum signal score (default 65). The 60-64 band was
@@ -19,7 +20,7 @@ from .token_list import load as load_tokens
 
 
 def symbol_allowlist():
-    """Active token list (SYMBOL_ALLOWLIST env, else data/token_list.json)."""
+    """Priority token list (SYMBOL_ALLOWLIST env, else data/token_list.json)."""
     return set(load_tokens())
 
 
@@ -29,6 +30,15 @@ def filter_symbols(symbols):
     if not allowed:
         return list(symbols)
     return [s for s in symbols if str(s).upper() in allowed]
+
+
+def ranking_score(signal):
+    """Score used to rank candidates. Priority tokens get a bonus, but no token
+    is excluded: the full universe is still scanned."""
+    score = float(getattr(signal, "score", 0) or 0)
+    if str(getattr(signal, "symbol", "")).upper() in symbol_allowlist():
+        score += float(os.getenv("PRIORITY_SCORE_BONUS", "5"))
+    return score
 
 
 def passes_history_rule(symbol):

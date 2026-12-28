@@ -3,7 +3,7 @@ import unittest
 from types import SimpleNamespace
 from unittest import mock
 
-from trade_bot.signal_rules import filter_symbols, passes_score_rule
+from trade_bot.signal_rules import filter_symbols, passes_score_rule, ranking_score
 
 
 def sig(score, direction):
@@ -20,9 +20,13 @@ class SignalRulesTests(unittest.TestCase):
     def tearDown(self):
         self._env.stop()
 
-    def test_default_token_list_filters_universe(self):
+    def test_filter_symbols_still_available_as_helper(self):
         universe = ["BTCUSDT", "PEOPLEUSDT", "WINUSDT", "EPICUSDT"]
         self.assertEqual(filter_symbols(universe), ["PEOPLEUSDT", "WINUSDT"])
+
+    def test_priority_token_gets_bonus_but_not_excluded(self):
+        self.assertEqual(ranking_score(SimpleNamespace(symbol="PEOPLEUSDT", score=66)), 71)
+        self.assertEqual(ranking_score(SimpleNamespace(symbol="BTCUSDT", score=66)), 66)
 
     def test_empty_allowlist_keeps_full_universe(self):
         os.environ["SYMBOL_ALLOWLIST"] = ""
