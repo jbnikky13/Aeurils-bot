@@ -338,9 +338,9 @@
       "win_pct": null
     },
     "AUSDT": {
-      "avg_net_pct": -1.145,
-      "closed": 3,
-      "scored": 1,
+      "avg_net_pct": -1.707,
+      "closed": 4,
+      "scored": 2,
       "win_pct": 0.0
     },
     "AVAUSDT": {
@@ -1226,10 +1226,10 @@
       "win_pct": null
     },
     "ILVUSDT": {
-      "avg_net_pct": 0.809,
-      "closed": 3,
-      "scored": 1,
-      "win_pct": 100.0
+      "avg_net_pct": -0.154,
+      "closed": 4,
+      "scored": 2,
+      "win_pct": 50.0
     },
     "INITUSDT": {
       "avg_net_pct": 7.224,
@@ -2252,9 +2252,9 @@
       "win_pct": 0.0
     },
     "TKOUSDT": {
-      "avg_net_pct": -3.181,
-      "closed": 1,
-      "scored": 1,
+      "avg_net_pct": -3.495,
+      "closed": 2,
+      "scored": 2,
       "win_pct": 0.0
     },
     "TLMUSDT": {
@@ -2318,10 +2318,10 @@
       "win_pct": 100.0
     },
     "TURBOUSDT": {
-      "avg_net_pct": 2.661,
-      "closed": 1,
-      "scored": 0,
-      "win_pct": null
+      "avg_net_pct": -0.246,
+      "closed": 2,
+      "scored": 1,
+      "win_pct": 0.0
     },
     "TUSDT": {
       "avg_net_pct": 2.914,
