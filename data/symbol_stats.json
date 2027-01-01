@@ -913,6 +913,12 @@
       "scored": 1,
       "win_pct": 0.0
     },
+    "EWZSBUSDT": {
+      "avg_net_pct": 0.284,
+      "closed": 1,
+      "scored": 0,
+      "win_pct": null
+    },
     "FDUSDUSDT": {
       "avg_net_pct": -0.267,
       "closed": 7,
