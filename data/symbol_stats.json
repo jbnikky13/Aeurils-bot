@@ -1094,10 +1094,10 @@
       "win_pct": 0.0
     },
     "GRAMUSDT": {
-      "avg_net_pct": -0.439,
-      "closed": 3,
-      "scored": 1,
-      "win_pct": 100.0
+      "avg_net_pct": -1.255,
+      "closed": 4,
+      "scored": 2,
+      "win_pct": 50.0
     },
     "GRTUSDT": {
       "avg_net_pct": -0.462,
