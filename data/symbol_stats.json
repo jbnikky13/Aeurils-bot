@@ -1100,10 +1100,10 @@
       "win_pct": 0.0
     },
     "GRAMUSDT": {
-      "avg_net_pct": -1.255,
-      "closed": 4,
-      "scored": 2,
-      "win_pct": 50.0
+      "avg_net_pct": -0.208,
+      "closed": 5,
+      "scored": 3,
+      "win_pct": 66.7
     },
     "GRTUSDT": {
       "avg_net_pct": -0.462,
@@ -1304,10 +1304,10 @@
       "win_pct": 0.0
     },
     "JOEUSDT": {
-      "avg_net_pct": 2.126,
-      "closed": 1,
-      "scored": 0,
-      "win_pct": null
+      "avg_net_pct": 3.803,
+      "closed": 2,
+      "scored": 1,
+      "win_pct": 100.0
     },
     "JPMBUSDT": {
       "avg_net_pct": 0.563,
