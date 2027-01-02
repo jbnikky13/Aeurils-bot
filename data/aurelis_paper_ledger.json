@@ -77964,8 +77964,8 @@
         "tp2_hit_at": null,
         "sl_hit_at": null,
         "exit_reason": null,
-        "last_price": 0.181,
-        "last_checked_at": "2027-01-02T16:20:00+00:00",
+        "last_price": 0.182,
+        "last_checked_at": "2027-01-02T20:50:00+00:00",
         "max_favorable_pct": 3.7837837837837873,
         "max_adverse_pct": 0.540540540540541,
         "expiry_at": "2027-01-03T00:06:20.408722+00:00",
@@ -77978,7 +77978,7 @@
         "trailing_atr_multiplier": 2.0,
         "initial_risk": 0.007928571428571424,
         "realized_r": 0.0,
-        "unrealized_r": 0.5045045045045052,
+        "unrealized_r": 0.37837837837837895,
         "signal_source": "PRIMARY",
         "confluence_score": 70.0,
         "confluence_tier": "A_SETUP"
@@ -78093,8 +78093,8 @@
         "tp2_hit_at": null,
         "sl_hit_at": null,
         "exit_reason": null,
-        "last_price": 0.0213,
-        "last_checked_at": "2027-01-02T16:20:00+00:00",
+        "last_price": 0.0216,
+        "last_checked_at": "2027-01-02T20:50:00+00:00",
         "max_favorable_pct": 4.9327354260089695,
         "max_adverse_pct": 0.0,
         "expiry_at": "2027-01-03T00:06:21.767402+00:00",
@@ -78107,7 +78107,7 @@
         "trailing_atr_multiplier": 2.0,
         "initial_risk": 0.0011892857142857156,
         "realized_r": 0.0,
-        "unrealized_r": 0.8408408408408407,
+        "unrealized_r": 0.5885885885885873,
         "signal_source": "PRIMARY",
         "confluence_score": 70.0,
         "confluence_tier": "A_SETUP"
@@ -78615,6 +78615,19 @@
         "daily_return_pct": 0.6333244636623103,
         "weekly_return_pct": 1.4802880955498754,
         "max_drawdown_pct": 0.0
+      },
+      {
+        "id": 11,
+        "captured_at": "2027-01-02T20:58:48.639108+00:00",
+        "equity_index": 100.25086017171472,
+        "open_positions": 2,
+        "aggregate_open_risk_pct": 0.5,
+        "realized_r": 0.036473719891878975,
+        "unrealized_r": 0.9669669669669663,
+        "total_r": 1.0034406868588452,
+        "daily_return_pct": 0.5384584973610274,
+        "weekly_return_pct": 1.3846237056271082,
+        "max_drawdown_pct": 0.09426893805493657
       }
     ]
   },
