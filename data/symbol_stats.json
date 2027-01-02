@@ -260,8 +260,8 @@
       "win_pct": 0.0
     },
     "ARPAUSDT": {
-      "avg_net_pct": 0.412,
-      "closed": 1,
+      "avg_net_pct": 1.146,
+      "closed": 2,
       "scored": 0,
       "win_pct": null
     },
@@ -601,6 +601,12 @@
       "scored": 0,
       "win_pct": null
     },
+    "CGPTUSDT": {
+      "avg_net_pct": 2.121,
+      "closed": 1,
+      "scored": 0,
+      "win_pct": null
+    },
     "CHIPUSDT": {
       "avg_net_pct": -7.881,
       "closed": 1,
@@ -704,10 +710,10 @@
       "win_pct": 100.0
     },
     "CVXUSDT": {
-      "avg_net_pct": -1.553,
-      "closed": 4,
-      "scored": 1,
-      "win_pct": 0.0
+      "avg_net_pct": -0.235,
+      "closed": 5,
+      "scored": 2,
+      "win_pct": 50.0
     },
     "CYBERUSDT": {
       "avg_net_pct": -1.361,
@@ -1280,8 +1286,8 @@
       "win_pct": null
     },
     "IQUSDT": {
-      "avg_net_pct": 0.926,
-      "closed": 1,
+      "avg_net_pct": 0.841,
+      "closed": 2,
       "scored": 0,
       "win_pct": null
     },
